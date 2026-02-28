@@ -1,0 +1,15 @@
+C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.Application\bin\Debug\net9.0\Hypesoft.Application.deps.json
+C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.Application\bin\Debug\net9.0\Hypesoft.Application.dll
+C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.Application\bin\Debug\net9.0\Hypesoft.Application.pdb
+C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.Application\bin\Debug\net9.0\Hypesoft.Domain.dll
+C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.Application\bin\Debug\net9.0\Hypesoft.Domain.pdb
+C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.Application\obj\Debug\net9.0\Hypesoft.Application.csproj.AssemblyReference.cache
+C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.Application\obj\Debug\net9.0\Hypesoft.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.Application\obj\Debug\net9.0\Hypesoft.Application.AssemblyInfoInputs.cache
+C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.Application\obj\Debug\net9.0\Hypesoft.Application.AssemblyInfo.cs
+C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.Application\obj\Debug\net9.0\Hypesoft.Application.csproj.CoreCompileInputs.cache
+C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.Application\obj\Debug\net9.0\Hypesoft.61B6789D.Up2Date
+C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.Application\obj\Debug\net9.0\Hypesoft.Application.dll
+C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.Application\obj\Debug\net9.0\refint\Hypesoft.Application.dll
+C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.Application\obj\Debug\net9.0\Hypesoft.Application.pdb
+C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.Application\obj\Debug\net9.0\ref\Hypesoft.Application.dll
