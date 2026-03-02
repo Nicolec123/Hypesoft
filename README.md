@@ -2,7 +2,7 @@ Hypesoft - Sistema de Gestão de Produtos
 
 Sistema completo de gestão de produtos desenvolvido como desafio técnico, com foco em código organizado, bem estruturado e boas práticas — adequado para demonstração de habilidades em uma vaga júnior.
 
- Inicio
+ Início
 
 O projeto implementa um CRUD de produtos com categorias, controle de estoque e dashboard, seguindo uma arquitetura em camadas no backend e uma estrutura modular no frontend.
 
@@ -72,14 +72,14 @@ Priorizei organização e clareza ao invés de complexidade desnecessária.
  Com Docker (recomendado)
 
 ```bash
- Na raiz do projeto
-docker-compose up -d
+# Na raiz do projeto (primeira vez: use --build para construir as imagens)
+docker-compose up --build -d
 
- Aguardar ~30s para os serviços subirem
- Frontend: http://localhost:3000
- API: http://localhost:5000
- Swagger: http://localhost:5000/swagger
- MongoDB: localhost:27017
+# Aguardar ~30s para os serviços subirem
+# Frontend: http://localhost:3000
+# API: http://localhost:5000
+# Swagger: http://localhost:5000/swagger
+# MongoDB: localhost:27017
 ```
 
  Desenvolvimento local
@@ -90,7 +90,7 @@ Backend:
 cd backend
 dotnet restore
 dotnet run --project Hypesoft.API
- API em http://localhost:5000
+# API em http://localhost:5000
 ```
 
 Frontend (em outro terminal):
@@ -99,7 +99,7 @@ Frontend (em outro terminal):
 cd frontend
 npm install
 npm run dev
- Frontend em http://localhost:3000 (com proxy para API em :5000)
+# Frontend em http://localhost:3000 (com proxy para API em :5000)
 ```
 
 MongoDB — precisa estar rodando (Docker ou local):
