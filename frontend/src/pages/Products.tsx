@@ -42,6 +42,13 @@ export function Products() {
 
   const handleSearch = () => setSearch(searchInput)
 
+  const handleCategoryChange = (id: string) => {
+    setCategoryId(id)
+    setPage(1)
+    setSearch('')
+    setSearchInput('')
+  }
+
   const hasProducts = data && data.items.length > 0
 
   return (
@@ -69,10 +76,7 @@ export function Products() {
               onSearchInputChange={setSearchInput}
               onSearch={handleSearch}
               categoryId={categoryId}
-              onCategoryChange={(id) => {
-                setCategoryId(id)
-                setPage(1)
-              }}
+              onCategoryChange={handleCategoryChange}
               categories={categories}
             />
           </div>

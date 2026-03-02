@@ -1,5 +1,3 @@
-version: '3.8'
-
 services:
   mongodb:
     image: mongo:7
@@ -17,7 +15,7 @@ services:
   api:
     build:
       context: ./backend
-      dockerfile: Hypesoft.API/Dockerfile
+      dockerfile: Dockerfile.api
     container_name: hypesoft-api
     ports:
       - "5000:8080"

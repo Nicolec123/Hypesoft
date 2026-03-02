@@ -39,6 +39,7 @@ export function FilterDropdown({
 }: FilterDropdownProps) {
   const [open, setOpen] = useState(false)
   const inputRef = useRef<HTMLInputElement>(null)
+  const closedByCategoryRef = useRef(false)
 
   useEffect(() => {
     if (open) {
@@ -46,8 +47,14 @@ export function FilterDropdown({
     }
   }, [open])
 
+  const handleSearchClick = () => {
+    onSearch()
+    setOpen(false)
+  }
+
   const handleCategorySelect = (id: string) => {
     onCategoryChange(id)
+    closedByCategoryRef.current = true
     setOpen(false)
   }
 
@@ -57,7 +64,16 @@ export function FilterDropdown({
       : 'Todas as categorias'
 
   return (
-    <DropdownMenuRoot open={open} onOpenChange={setOpen}>
+    <DropdownMenuRoot
+      open={open}
+      onOpenChange={(nextOpen) => {
+        if (!nextOpen) {
+          if (!closedByCategoryRef.current) onSearch()
+          closedByCategoryRef.current = false
+        }
+        setOpen(nextOpen)
+      }}
+    >
       <DropdownMenuTrigger asChild>
         <button
           type="button"
@@ -88,12 +104,12 @@ export function FilterDropdown({
               onKeyDown={(e) => {
                 if (e.key === 'Enter') {
                   e.preventDefault()
-                  onSearch()
+                  handleSearchClick()
                 }
               }}
               className="min-w-0 flex-1"
             />
-            <Button type="button" variant="outline" onClick={onSearch} className="shrink-0">
+            <Button type="button" variant="outline" onClick={handleSearchClick} className="shrink-0">
               <Search className="h-4 w-4" />
             </Button>
           </div>

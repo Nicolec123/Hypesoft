@@ -56,3 +56,4 @@ C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.AP
 C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.API\obj\Debug\net9.0\Hypesoft.API.pdb
 C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.API\obj\Debug\net9.0\Hypesoft.API.genruntimeconfig.cache
 C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.API\obj\Debug\net9.0\ref\Hypesoft.API.dll
+C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.API\obj\Debug\net9.0\Hypesoft.API.sourcelink.json

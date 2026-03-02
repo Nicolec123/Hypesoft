@@ -15,3 +15,4 @@ C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.In
 C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.Infrastructure\obj\Debug\net9.0\refint\Hypesoft.Infrastructure.dll
 C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.Infrastructure\obj\Debug\net9.0\Hypesoft.Infrastructure.pdb
 C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.Infrastructure\obj\Debug\net9.0\ref\Hypesoft.Infrastructure.dll
+C:\Users\nicol\OneDrive\Área de Trabalho\Hypesoft-vaga-full\backend\Hypesoft.Infrastructure\obj\Debug\net9.0\Hypesoft.Infrastructure.sourcelink.json
